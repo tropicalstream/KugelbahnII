@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+.DS_Store
+
+# Vendor SDK is supplied locally for source builds.
+app/libs/MercuryAndroidSDK*.aar
+*.apk
+*.aab
+*.jks
+*.keystore

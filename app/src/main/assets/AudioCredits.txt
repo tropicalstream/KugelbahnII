@@ -1,0 +1,42 @@
+Kugelbahn II 2.6  |  Audio credits
+
+Title Run uses the first twelve seconds of the local TapKugelbahn
+level-one title simulation. Its 120 Hz GameHost trace supplies every
+strike, pitch and rolling speed. The roll, clack, xylophone and ratchet
+are resampled, panned and sent to alternating stereo delays.
+
+The tuned landings on The Orrery and Grand Tour, Steamworks and Pinfall
+use cuts of the original xylophone. The exhaust uses the rolling sample.
+The earlier Six Steps mix used the six samples credited below.
+
+Xylophone jingle.wav by spazzo_1493
+https://commons.wikimedia.org/wiki/File:Xylophone_jingle.wav
+Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+Claves.ogg (clack and drop), public domain
+https://commons.wikimedia.org/wiki/File:Claves.ogg
+
+Tools Ratchet.ogg by CapsLok, CC0
+https://commons.wikimedia.org/wiki/File:Tools_Ratchet.ogg
+
+LatinTriangle.ogg by Freddythehat, public domain
+https://commons.wikimedia.org/wiki/File:LatinTriangle.ogg
+
+Rolling toy rattle on floor.ogg by stephan, public domain
+https://commons.wikimedia.org/wiki/File:Rolling_toy_rattle_on_floor.ogg
+
+The original instrumental Meridian and additional machine effects
+were made with Sound for Kugelbahn II.
+
+Pixel Odyssey uses the original 40-second instrumental and arcade
+effects session generated with OpenAI Sound. The laser, engine and
+portal are cut and processed from that session. The other effects
+are short synthesized game signals. tools/arcade/mix.py prepares
+the loop, sample envelopes and cuts for the in-game mixer.
+
+Light Years features an original instrumental and a pair of spatial
+effects made with OpenAI Sound. The score is balanced for the glasses
+and faded at the lap boundary. The gravity sweep and passing stardust
+were cut from the effects take. The 30 Hz click train is synthesized
+to illustrate the Crab pulsar. See tools/cosmos/mix.py for the edits.

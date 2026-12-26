@@ -1,0 +1,15 @@
+Light Years • Kugelbahn II 2.6
+
+Earth surface — NASA Earth Observatory, Blue Marble Next Generation,
+January 2004 composite with topography and bathymetry. Reto Stöckli
+and NASA Earth Observatory. The atmosphere and moving clouds are simulated.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/
+
+Moon surface — CGI Moon Kit. NASA's Scientific Visualization Studio.
+The lunar color map uses Lunar Reconnaissance Orbiter Camera data
+from NASA, GSFC and Arizona State University.
+https://science.nasa.gov/svs/cgi-moon-kit/
+
+All other objects, skies, light echoes and effects are illustrations.
+Travel times are rounded one-way figures. Sizes, paths and speeds
+are compressed for the ride. The sound effects are artistic interpretations.
